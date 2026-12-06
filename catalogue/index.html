@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Browse 300 works under consideration for Music Video Turning Points.">
+<title>The catalogue | Music Video Turning Points</title>
+<style>
+:root{color-scheme:light;--ink:#181818;--paper:#fff9f5;--muted:#615b61;--line:#e6dcd6;--accent:#6040b8;--coral:#ff385c;font-family:'Plus Jakarta Sans',Inter,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);line-height:1.55}a{color:var(--accent);font-weight:750}a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}[hidden]{display:none!important}
+.wrap{width:min(1100px,calc(100% - 40px));margin:auto}header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 24px;padding:20px 0}header a{text-decoration:none}header .brand{color:var(--ink)}main{padding-bottom:60px}
+.hero{background:var(--ink);color:var(--paper);padding:clamp(28px,6vw,72px);border-radius:24px;border-top:6px solid var(--coral)}h1{margin:0;font-size:clamp(2.7rem,7vw,5.25rem);line-height:1;letter-spacing:-.07em}.hero p{max-width:53ch;margin:.9rem 0 0;color:#ede4e8;font-size:1.06rem}
+.filters{display:flex;gap:16px;align-items:end;flex-wrap:wrap;margin:28px 0 12px}.filters label{display:grid;gap:5px;font-weight:750}.filters label:first-child{flex:1;min-width:200px}input,select{background:white;color:var(--ink);border:1px solid #847a83;border-radius:8px;padding:9px 12px;min-height:44px;font:inherit}.count{color:var(--muted);margin:0 0 22px}.edition{margin:0 0 26px}.edition h2{font-size:1.24rem;margin:0 0 8px}.works{list-style:none;margin:0;padding:0;background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}.works li{display:grid;grid-template-columns:4.2rem minmax(0,1fr) minmax(0,.62fr);gap:8px 16px;padding:10px 14px}.works li+li{border-top:1px solid var(--line)}.year{color:var(--accent);font-variant-numeric:tabular-nums;font-weight:750}.artist{color:var(--muted)}.work-title{font-weight:730;overflow-wrap:anywhere}
+@media(max-width:580px){.wrap{width:calc(100% - 24px)}.works li{grid-template-columns:3.3rem minmax(0,1fr);gap:2px 12px}.artist{grid-column:2}.filters label{width:100%}}
+</style></head><body>
+<header><div class="wrap"><a class="brand" href="../">Music Video Turning Points</a><a href="../">Explore Edition 01</a></div></header>
+<main class="wrap">
+<section class="hero"><h1>The catalogue</h1><p>Explore 300 candidates across ten editions. Titles, versions and years are working catalogue details.</p></section>
+<div class="filters" hidden id="filters"><label>Search the catalogue<input id="query" type="search" placeholder="Title, artist or year"></label><label>Edition<select id="edition"><option value="">All editions</option><option value="01">Edition 01</option><option value="02">Edition 02</option><option value="03">Edition 03</option><option value="04">Edition 04</option><option value="05">Edition 05</option><option value="06">Edition 06</option><option value="07">Edition 07</option><option value="08">Edition 08</option><option value="09">Edition 09</option><option value="10">Edition 10</option></select></label></div>
+<p class="count" id="count" role="status">300 candidates</p>
+<p id="empty" hidden>Try another title, artist or year, or choose All editions.</p>
+<section class="edition" data-edition="01"><h2>Edition 01</h2><ul class="works">
+<li><span class="year">1894</span> <span class="work-title">The Little Lost Child</span> <span class="artist">Edward B. Marks &amp; Joseph W. Stern</span></li>
+<li><span class="year">1894</span> <span class="work-title">Dickson Experimental Sound Film</span> <span class="artist">William Kennedy Laurie Dickson</span></li>
+<li><span class="year">1924</span> <span class="work-title">Oh Mabel</span> <span class="artist">Fleischer Studios</span></li>
+<li><span class="year">1927</span> <span class="work-title">Blue Skies (The Jazz Singer)</span> <span class="artist">Al Jolson</span></li>
+<li><span class="year">1929</span> <span class="work-title">St. Louis Blues (short film)</span> <span class="artist">Bessie Smith</span></li>
+<li><span class="year">1929</span> <span class="work-title">Black and Tan</span> <span class="artist">Duke Ellington</span></li>
+<li><span class="year">1931</span> <span class="work-title">Studie Nr. 7</span> <span class="artist">Oskar Fischinger</span></li>
+<li><span class="year">1932</span> <span class="work-title">Minnie the Moocher</span> <span class="artist">Cab Calloway / Fleischer Studios</span></li>
+<li><span class="year">1933</span> <span class="work-title">The Old Man of the Mountain</span> <span class="artist">Cab Calloway / Fleischer Studios</span></li>
+<li><span class="year">1933</span> <span class="work-title">By a Waterfall (Footlight Parade)</span> <span class="artist">Ruby Keeler / Dick Powell</span></li>
+<li><span class="year">1935</span> <span class="work-title">Por una Cabeza (Tango Bar)</span> <span class="artist">Carlos Gardel</span></li>
+<li><span class="year">1940</span> <span class="work-title">The Sorcerer&#x27;s Apprentice (Fantasia)</span> <span class="artist">Leopold Stokowski / Disney</span></li>
+<li><span class="year">1941</span> <span class="work-title">Take the A Train (Soundie)</span> <span class="artist">Duke Ellington</span></li>
+<li><span class="year">1942</span> <span class="work-title">Paper Doll (Soundie)</span> <span class="artist">The Mills Brothers / Dorothy Dandridge</span></li>
+<li><span class="year">1943</span> <span class="work-title">Jumpin&#x27; Jive (Stormy Weather)</span> <span class="artist">Cab Calloway</span></li>
+<li><span class="year">1945</span> <span class="work-title">Frim Fram Sauce (Soundie; date to check)</span> <span class="artist">Nat King Cole Trio</span></li>
+<li><span class="year">1945</span> <span class="work-title">Ghannili Shwaya Shwaya (film: Sallama; 1945)</span> <span class="artist">Umm Kulthum</span></li>
+<li><span class="year">1955</span> <span class="work-title">Pyar Hua Ikrar Hua (Shree 420)</span> <span class="artist">Lata Mangeshkar / Manna Dey</span></li>
+<li><span class="year">1957</span> <span class="work-title">Jailhouse Rock (film sequence)</span> <span class="artist">Elvis Presley</span></li>
+<li><span class="year">1958</span> <span class="work-title">Aaja Re Pardesi (Madhumati)</span> <span class="artist">Lata Mangeshkar</span></li>
+</ul></section>
+<section class="edition" data-edition="02"><h2>Edition 02</h2><ul class="works">
+<li><span class="year">1960</span> <span class="work-title">The Click Song (early television performance)</span> <span class="artist">Miriam Makeba</span></li>
+<li><span class="year">1960</span> <span class="work-title">Pyar Kiya To Darna Kya (Mughal-e-Azam)</span> <span class="artist">Lata Mangeshkar</span></li>
+<li><span class="year">1961</span> <span class="work-title">The Twist (television performance; version to identify)</span> <span class="artist">Chubby Checker</span></li>
+<li><span class="year">1962</span> <span class="work-title">Tous les garçons et les filles (Scopitone)</span> <span class="artist">Françoise Hardy</span></li>
+<li><span class="year">1962</span> <span class="work-title">Le Poinçonneur des Lilas (Scopitone; version date to check)</span> <span class="artist">Serge Gainsbourg</span></li>
+<li><span class="year">1963</span> <span class="work-title">Sukiyaki (Ue o Muite Arukō; television clip)</span> <span class="artist">Kyu Sakamoto</span></li>
+<li><span class="year">1964</span> <span class="work-title">La plus belle pour aller danser (film/Scopitone version to check)</span> <span class="artist">Sylvie Vartan</span></li>
+<li><span class="year">1964</span> <span class="work-title">Can&#x27;t Buy Me Love (A Hard Day&#x27;s Night)</span> <span class="artist">The Beatles</span></li>
+<li><span class="year">1964</span> <span class="work-title">The House of the Rising Sun (promotional film)</span> <span class="artist">The Animals</span></li>
+<li><span class="year">1965</span> <span class="work-title">Subterranean Homesick Blues</span> <span class="artist">Bob Dylan</span></li>
+<li><span class="year">1965</span> <span class="work-title">Help! (promotional clip)</span> <span class="artist">The Beatles</span></li>
+<li><span class="year">1966</span> <span class="work-title">These Boots Are Made for Walkin&#x27; (film; release 1966)</span> <span class="artist">Nancy Sinatra</span></li>
+<li><span class="year">1966</span> <span class="work-title">Dead End Street</span> <span class="artist">The Kinks</span></li>
+<li><span class="year">1966</span> <span class="work-title">Happy Jack</span> <span class="artist">The Who</span></li>
+<li><span class="year">1966</span> <span class="work-title">Good Vibrations (promotional film)</span> <span class="artist">The Beach Boys</span></li>
+<li><span class="year">1967</span> <span class="work-title">Strawberry Fields Forever</span> <span class="artist">The Beatles</span></li>
+<li><span class="year">1967</span> <span class="work-title">Penny Lane</span> <span class="artist">The Beatles</span></li>
+<li><span class="year">1967</span> <span class="work-title">Domingo no Parque (Festival da Música Popular Brasileira)</span> <span class="artist">Gilberto Gil / Os Mutantes</span></li>
+<li><span class="year">1967</span> <span class="work-title">Nights in White Satin (promotional film)</span> <span class="artist">The Moody Blues</span></li>
+<li><span class="year">1967</span> <span class="work-title">Arnold Layne</span> <span class="artist">Pink Floyd</span></li>
+<li><span class="year">1967</span> <span class="work-title">A Whiter Shade of Pale (promotional film)</span> <span class="artist">Procol Harum</span></li>
+<li><span class="year">1968</span> <span class="work-title">Aaj Kal Tere Mere Pyar Ke Charche (Brahmachari; 1968)</span> <span class="artist">Mohammed Rafi / Suman Kalyanpur</span></li>
+<li><span class="year">1968</span> <span class="work-title">Jumpin&#x27; Jack Flash (make-up promo)</span> <span class="artist">The Rolling Stones</span></li>
+<li><span class="year">1968</span> <span class="work-title">Head (Porpoise Song sequence)</span> <span class="artist">The Monkees</span></li>
+<li><span class="year">1969</span> <span class="work-title">Space Oddity (Love You Till Tuesday version)</span> <span class="artist">David Bowie</span></li>
+</ul></section>
+<section class="edition" data-edition="03"><h2>Edition 03</h2><ul class="works">
+<li><span class="year">1970</span> <span class="work-title">I Want You Back (television performance; 1970)</span> <span class="artist">The Jackson 5</span></li>
+<li><span class="year">1970</span> <span class="work-title">Let It Be (film performance)</span> <span class="artist">The Beatles</span></li>
+<li><span class="year">1971</span> <span class="work-title">Ballade de Melody Nelson (Melody film)</span> <span class="artist">Serge Gainsbourg / Jane Birkin</span></li>
+<li><span class="year">1972</span> <span class="work-title">Imagine (original film sequence; 1971 song)</span> <span class="artist">John Lennon</span></li>
+<li><span class="year">1972</span> <span class="work-title">Starman (Top of the Pops)</span> <span class="artist">David Bowie</span></li>
+<li><span class="year">1972</span> <span class="work-title">Children of the Revolution (Born to Boogie sequence)</span> <span class="artist">T. Rex</span></li>
+<li><span class="year">1972</span> <span class="work-title">School&#x27;s Out (promotional film)</span> <span class="artist">Alice Cooper</span></li>
+<li><span class="year">1973</span> <span class="work-title">Angie (promotional video)</span> <span class="artist">The Rolling Stones</span></li>
+<li><span class="year">1974</span> <span class="work-title">Waterloo (Eurovision performance)</span> <span class="artist">ABBA</span></li>
+<li><span class="year">1975</span> <span class="work-title">Yeh Dosti (Sholay)</span> <span class="artist">Kishore Kumar / Manna Dey</span></li>
+<li><span class="year">1975</span> <span class="work-title">Bohemian Rhapsody</span> <span class="artist">Queen</span></li>
+<li><span class="year">1975</span> <span class="work-title">SOS</span> <span class="artist">ABBA</span></li>
+<li><span class="year">1975</span> <span class="work-title">Space Oddity (1975 promo)</span> <span class="artist">David Bowie</span></li>
+<li><span class="year">1976</span> <span class="work-title">Daddy Cool (television performance; version to identify)</span> <span class="artist">Boney M.</span></li>
+<li><span class="year">1976</span> <span class="work-title">Dancing Queen</span> <span class="artist">ABBA</span></li>
+<li><span class="year">1976</span> <span class="work-title">A far l&#x27;amore comincia tu (TV performance)</span> <span class="artist">Raffaella Carrà</span></li>
+<li><span class="year">1976</span> <span class="work-title">Jocko Homo</span> <span class="artist">Devo</span></li>
+<li><span class="year">1977</span> <span class="work-title">Heroes</span> <span class="artist">David Bowie</span></li>
+<li><span class="year">1977</span> <span class="work-title">Stayin&#x27; Alive (promotional video)</span> <span class="artist">Bee Gees</span></li>
+<li><span class="year">1977</span> <span class="work-title">God Save the Queen (promo)</span> <span class="artist">Sex Pistols</span></li>
+<li><span class="year">1977</span> <span class="work-title">Jamming (period performance footage)</span> <span class="artist">Bob Marley &amp; The Wailers</span></li>
+<li><span class="year">1978</span> <span class="work-title">Wuthering Heights (red dress version)</span> <span class="artist">Kate Bush</span></li>
+<li><span class="year">1979</span> <span class="work-title">Heart of Glass (promo; single 1979)</span> <span class="artist">Blondie</span></li>
+<li><span class="year">1979</span> <span class="work-title">Video Killed the Radio Star</span> <span class="artist">The Buggles</span></li>
+<li><span class="year">1979</span> <span class="work-title">Cars</span> <span class="artist">Gary Numan</span></li>
+</ul></section>
+<section class="edition" data-edition="04"><h2>Edition 04</h2><ul class="works">
+<li><span class="year">1980</span> <span class="work-title">Ashes to Ashes</span> <span class="artist">David Bowie</span></li>
+<li><span class="year">1980</span> <span class="work-title">Back in Black (promo)</span> <span class="artist">AC/DC</span></li>
+<li><span class="year">1981</span> <span class="work-title">Once in a Lifetime (video; 1981)</span> <span class="artist">Talking Heads</span></li>
+<li><span class="year">1981</span> <span class="work-title">Girls on Film (long version)</span> <span class="artist">Duran Duran</span></li>
+<li><span class="year">1981</span> <span class="work-title">Don&#x27;t You Want Me</span> <span class="artist">The Human League</span></li>
+<li><span class="year">1981</span> <span class="work-title">Physical</span> <span class="artist">Olivia Newton-John</span></li>
+<li><span class="year">1981</span> <span class="work-title">Rapture</span> <span class="artist">Blondie</span></li>
+<li><span class="year">1981</span> <span class="work-title">Ghost Town</span> <span class="artist">The Specials</span></li>
+<li><span class="year">1982</span> <span class="work-title">Rio</span> <span class="artist">Duran Duran</span></li>
+<li><span class="year">1982</span> <span class="work-title">Shock the Monkey</span> <span class="artist">Peter Gabriel</span></li>
+<li><span class="year">1982</span> <span class="work-title">Mickey</span> <span class="artist">Toni Basil</span></li>
+<li><span class="year">1982</span> <span class="work-title">Rock the Casbah</span> <span class="artist">The Clash</span></li>
+<li><span class="year">1982</span> <span class="work-title">The Message</span> <span class="artist">Grandmaster Flash &amp; The Furious Five</span></li>
+<li><span class="year">1982</span> <span class="work-title">I Ran (So Far Away)</span> <span class="artist">A Flock of Seagulls</span></li>
+<li><span class="year">1983</span> <span class="work-title">Kimi ni Mune Kyun</span> <span class="artist">Yellow Magic Orchestra</span></li>
+<li><span class="year">1983</span> <span class="work-title">Billie Jean (video; 1983)</span> <span class="artist">Michael Jackson</span></li>
+<li><span class="year">1983</span> <span class="work-title">Beat It</span> <span class="artist">Michael Jackson</span></li>
+<li><span class="year">1983</span> <span class="work-title">Thriller</span> <span class="artist">Michael Jackson</span></li>
+<li><span class="year">1983</span> <span class="work-title">Sweet Dreams (Are Made of This)</span> <span class="artist">Eurythmics</span></li>
+<li><span class="year">1983</span> <span class="work-title">Rockit</span> <span class="artist">Herbie Hancock</span></li>
+<li><span class="year">1983</span> <span class="work-title">Total Eclipse of the Heart</span> <span class="artist">Bonnie Tyler</span></li>
+<li><span class="year">1983</span> <span class="work-title">Girls Just Want to Have Fun</span> <span class="artist">Cyndi Lauper</span></li>
+<li><span class="year">1983</span> <span class="work-title">Gimme All Your Lovin&#x27;</span> <span class="artist">ZZ Top</span></li>
+<li><span class="year">1983</span> <span class="work-title">Every Breath You Take</span> <span class="artist">The Police</span></li>
+<li><span class="year">1984</span> <span class="work-title">Like a Virgin</span> <span class="artist">Madonna</span></li>
+<li><span class="year">1984</span> <span class="work-title">When Doves Cry</span> <span class="artist">Prince and the Revolution</span></li>
+<li><span class="year">1984</span> <span class="work-title">I Want to Break Free</span> <span class="artist">Queen</span></li>
+<li><span class="year">1984</span> <span class="work-title">Wake Me Up Before You Go-Go</span> <span class="artist">Wham!</span></li>
+<li><span class="year">1984</span> <span class="work-title">Rock Box</span> <span class="artist">Run-D.M.C.</span></li>
+<li><span class="year">1984</span> <span class="work-title">You Might Think</span> <span class="artist">The Cars</span></li>
+</ul></section>
+<section class="edition" data-edition="05"><h2>Edition 05</h2><ul class="works">
+<li><span class="year">1985</span> <span class="work-title">Take On Me (second video)</span> <span class="artist">a-ha</span></li>
+<li><span class="year">1985</span> <span class="work-title">Money for Nothing</span> <span class="artist">Dire Straits</span></li>
+<li><span class="year">1985</span> <span class="work-title">Cry</span> <span class="artist">Godley &amp; Creme</span></li>
+<li><span class="year">1985</span> <span class="work-title">Running Up That Hill</span> <span class="artist">Kate Bush</span></li>
+<li><span class="year">1985</span> <span class="work-title">Material Girl</span> <span class="artist">Madonna</span></li>
+<li><span class="year">1985</span> <span class="work-title">Rock Me Amadeus</span> <span class="artist">Falco</span></li>
+<li><span class="year">1985</span> <span class="work-title">Maria Magdalena</span> <span class="artist">Sandra</span></li>
+<li><span class="year">1985</span> <span class="work-title">We Are the World</span> <span class="artist">USA for Africa</span></li>
+<li><span class="year">1985</span> <span class="work-title">How Will I Know</span> <span class="artist">Whitney Houston</span></li>
+<li><span class="year">1985</span> <span class="work-title">The Sweetest Taboo</span> <span class="artist">Sade</span></li>
+<li><span class="year">1985</span> <span class="work-title">Cloudbusting</span> <span class="artist">Kate Bush</span></li>
+<li><span class="year">1985</span> <span class="work-title">Oh Yeah (promotional video)</span> <span class="artist">Yello</span></li>
+<li><span class="year">1986</span> <span class="work-title">Sledgehammer</span> <span class="artist">Peter Gabriel</span></li>
+<li><span class="year">1986</span> <span class="work-title">Walk This Way</span> <span class="artist">Run-D.M.C. ft. Aerosmith</span></li>
+<li><span class="year">1986</span> <span class="work-title">Nasty</span> <span class="artist">Janet Jackson</span></li>
+<li><span class="year">1986</span> <span class="work-title">Musique Non Stop</span> <span class="artist">Kraftwerk</span></li>
+<li><span class="year">1986</span> <span class="work-title">Walk Like an Egyptian</span> <span class="artist">The Bangles</span></li>
+<li><span class="year">1986</span> <span class="work-title">Addicted to Love</span> <span class="artist">Robert Palmer</span></li>
+<li><span class="year">1986</span> <span class="work-title">Land of Confusion</span> <span class="artist">Genesis</span></li>
+<li><span class="year">1987</span> <span class="work-title">In Your Eyes (live at Athens; 1987)</span> <span class="artist">Youssou N’Dour / Peter Gabriel</span></li>
+<li><span class="year">1987</span> <span class="work-title">True Faith</span> <span class="artist">New Order</span></li>
+<li><span class="year">1987</span> <span class="work-title">Bad</span> <span class="artist">Michael Jackson</span></li>
+<li><span class="year">1987</span> <span class="work-title">Faith</span> <span class="artist">George Michael</span></li>
+<li><span class="year">1987</span> <span class="work-title">Where the Streets Have No Name</span> <span class="artist">U2</span></li>
+<li><span class="year">1987</span> <span class="work-title">Sign o&#x27; the Times (lyric video)</span> <span class="artist">Prince</span></li>
+<li><span class="year">1987</span> <span class="work-title">Never Gonna Give You Up</span> <span class="artist">Rick Astley</span></li>
+<li><span class="year">1988</span> <span class="work-title">Night of the Living Baseheads</span> <span class="artist">Public Enemy</span></li>
+<li><span class="year">1988</span> <span class="work-title">Straight Outta Compton</span> <span class="artist">N.W.A</span></li>
+<li><span class="year">1988</span> <span class="work-title">Fast Car (Nelson Mandela 70th Birthday Tribute performance)</span> <span class="artist">Tracy Chapman</span></li>
+<li><span class="year">1988</span> <span class="work-title">Im Nin’alu</span> <span class="artist">Ofra Haza</span></li>
+<li><span class="year">1989</span> <span class="work-title">Like a Prayer</span> <span class="artist">Madonna</span></li>
+<li><span class="year">1989</span> <span class="work-title">Rhythm Nation</span> <span class="artist">Janet Jackson</span></li>
+<li><span class="year">1989</span> <span class="work-title">Express Yourself</span> <span class="artist">Madonna</span></li>
+<li><span class="year">1989</span> <span class="work-title">One</span> <span class="artist">Metallica</span></li>
+<li><span class="year">1989</span> <span class="work-title">Lambada</span> <span class="artist">Kaoma</span></li>
+</ul></section>
+<section class="edition" data-edition="06"><h2>Edition 06</h2><ul class="works">
+<li><span class="year">1990</span> <span class="work-title">Vogue</span> <span class="artist">Madonna</span></li>
+<li><span class="year">1990</span> <span class="work-title">Enjoy the Silence</span> <span class="artist">Depeche Mode</span></li>
+<li><span class="year">1990</span> <span class="work-title">Nothing Compares 2 U</span> <span class="artist">Sinéad O&#x27;Connor</span></li>
+<li><span class="year">1990</span> <span class="work-title">Freedom! &#x27;90</span> <span class="artist">George Michael</span></li>
+<li><span class="year">1990</span> <span class="work-title">Can I Kick It?</span> <span class="artist">A Tribe Called Quest</span></li>
+<li><span class="year">1991</span> <span class="work-title">Désenchantée</span> <span class="artist">Mylène Farmer</span></li>
+<li><span class="year">1991</span> <span class="work-title">Smells Like Teen Spirit</span> <span class="artist">Nirvana</span></li>
+<li><span class="year">1991</span> <span class="work-title">Losing My Religion</span> <span class="artist">R.E.M.</span></li>
+<li><span class="year">1991</span> <span class="work-title">Black or White</span> <span class="artist">Michael Jackson</span></li>
+<li><span class="year">1991</span> <span class="work-title">Unfinished Sympathy</span> <span class="artist">Massive Attack</span></li>
+<li><span class="year">1992</span> <span class="work-title">November Rain (video; 1992)</span> <span class="artist">Guns N&#x27; Roses</span></li>
+<li><span class="year">1992</span> <span class="work-title">Digging in the Dirt</span> <span class="artist">Peter Gabriel</span></li>
+<li><span class="year">1992</span> <span class="work-title">Free Your Mind</span> <span class="artist">En Vogue</span></li>
+<li><span class="year">1992</span> <span class="work-title">Nuthin&#x27; but a G Thang</span> <span class="artist">Dr. Dre ft. Snoop Dogg</span></li>
+<li><span class="year">1992</span> <span class="work-title">Chinna Chinna Aasai (Roja; Minmini vocals)</span> <span class="artist">A. R. Rahman / Minmini</span></li>
+<li><span class="year">1993</span> <span class="work-title">Human Behaviour</span> <span class="artist">Björk</span></li>
+<li><span class="year">1993</span> <span class="work-title">Heart-Shaped Box</span> <span class="artist">Nirvana</span></li>
+<li><span class="year">1994</span> <span class="work-title">Sabotage</span> <span class="artist">Beastie Boys</span></li>
+<li><span class="year">1994</span> <span class="work-title">Buddy Holly</span> <span class="artist">Weezer</span></li>
+<li><span class="year">1994</span> <span class="work-title">Black Hole Sun</span> <span class="artist">Soundgarden</span></li>
+<li><span class="year">1994</span> <span class="work-title">Closer</span> <span class="artist">Nine Inch Nails</span></li>
+<li><span class="year">1994</span> <span class="work-title">Loser</span> <span class="artist">Beck</span></li>
+<li><span class="year">1995</span> <span class="work-title">Waterfalls</span> <span class="artist">TLC</span></li>
+<li><span class="year">1995</span> <span class="work-title">Scream</span> <span class="artist">Michael Jackson / Janet Jackson</span></li>
+<li><span class="year">1995</span> <span class="work-title">Common People</span> <span class="artist">Pulp</span></li>
+<li><span class="year">1995</span> <span class="work-title">It&#x27;s Oh So Quiet</span> <span class="artist">Björk</span></li>
+<li><span class="year">1996</span> <span class="work-title">Virtual Insanity</span> <span class="artist">Jamiroquai</span></li>
+<li><span class="year">1996</span> <span class="work-title">Firestarter</span> <span class="artist">The Prodigy</span></li>
+<li><span class="year">1996</span> <span class="work-title">Wannabe</span> <span class="artist">Spice Girls</span></li>
+<li><span class="year">1996</span> <span class="work-title">Macarena (Bayside Boys remix video)</span> <span class="artist">Los del Río</span></li>
+<li><span class="year">1997</span> <span class="work-title">Around the World</span> <span class="artist">Daft Punk</span></li>
+<li><span class="year">1997</span> <span class="work-title">Come to Daddy</span> <span class="artist">Aphex Twin</span></li>
+<li><span class="year">1997</span> <span class="work-title">The Rain (Supa Dupa Fly)</span> <span class="artist">Missy Elliott</span></li>
+<li><span class="year">1998</span> <span class="work-title">Tunak Tunak Tun</span> <span class="artist">Daler Mehndi</span></li>
+<li><span class="year">1998</span> <span class="work-title">No Surprises (video; 1998)</span> <span class="artist">Radiohead</span></li>
+<li><span class="year">1998</span> <span class="work-title">Ray of Light</span> <span class="artist">Madonna</span></li>
+<li><span class="year">1998</span> <span class="work-title">Automatic (video; 1998 release)</span> <span class="artist">Utada Hikaru</span></li>
+<li><span class="year">1999</span> <span class="work-title">Praise You (video; 1999)</span> <span class="artist">Fatboy Slim</span></li>
+<li><span class="year">1999</span> <span class="work-title">All Is Full of Love</span> <span class="artist">Björk</span></li>
+<li><span class="year">1999</span> <span class="work-title">Şımarık (international video era; original 1997)</span> <span class="artist">Tarkan</span></li>
+</ul></section>
+<section class="edition" data-edition="07"><h2>Edition 07</h2><ul class="works">
+<li><span class="year">2000</span> <span class="work-title">Untitled (How Does It Feel)</span> <span class="artist">D&#x27;Angelo</span></li>
+<li><span class="year">2000</span> <span class="work-title">Wait &amp; See (Risk)</span> <span class="artist">Hikaru Utada</span></li>
+<li><span class="year">2001</span> <span class="work-title">Evolution</span> <span class="artist">Ayumi Hamasaki</span></li>
+<li><span class="year">2001</span> <span class="work-title">Clint Eastwood</span> <span class="artist">Gorillaz</span></li>
+<li><span class="year">2001</span> <span class="work-title">One More Time</span> <span class="artist">Daft Punk</span></li>
+<li><span class="year">2001</span> <span class="work-title">Get Ur Freak On</span> <span class="artist">Missy Elliott</span></li>
+<li><span class="year">2001</span> <span class="work-title">Can&#x27;t Get You Out of My Head</span> <span class="artist">Kylie Minogue</span></li>
+<li><span class="year">2001</span> <span class="work-title">Whenever, Wherever (video; 2001)</span> <span class="artist">Shakira</span></li>
+<li><span class="year">2002</span> <span class="work-title">Saathiya (title sequence; Sonu Nigam vocals)</span> <span class="artist">A. R. Rahman / Sonu Nigam</span></li>
+<li><span class="year">2002</span> <span class="work-title">Star Guitar</span> <span class="artist">The Chemical Brothers</span></li>
+<li><span class="year">2002</span> <span class="work-title">Fell in Love with a Girl</span> <span class="artist">The White Stripes</span></li>
+<li><span class="year">2002</span> <span class="work-title">The Scientist</span> <span class="artist">Coldplay</span></li>
+<li><span class="year">2002</span> <span class="work-title">Remind Me</span> <span class="artist">Röyksopp</span></li>
+<li><span class="year">2002</span> <span class="work-title">Come into My World</span> <span class="artist">Kylie Minogue</span></li>
+<li><span class="year">2002</span> <span class="work-title">All the Things She Said</span> <span class="artist">t.A.T.u.</span></li>
+<li><span class="year">2003</span> <span class="work-title">Hurt</span> <span class="artist">Johnny Cash</span></li>
+<li><span class="year">2003</span> <span class="work-title">Hey Ya!</span> <span class="artist">OutKast</span></li>
+<li><span class="year">2003</span> <span class="work-title">Crazy in Love</span> <span class="artist">Beyoncé ft. Jay-Z</span></li>
+<li><span class="year">2003</span> <span class="work-title">Bring Me to Life</span> <span class="artist">Evanescence</span></li>
+<li><span class="year">2004</span> <span class="work-title">Toxic</span> <span class="artist">Britney Spears</span></li>
+<li><span class="year">2004</span> <span class="work-title">Dragostea Din Tei</span> <span class="artist">O-Zone</span></li>
+<li><span class="year">2004</span> <span class="work-title">Gasolina (video date to check)</span> <span class="artist">Daddy Yankee</span></li>
+<li><span class="year">2005</span> <span class="work-title">Feel Good Inc.</span> <span class="artist">Gorillaz</span></li>
+<li><span class="year">2006</span> <span class="work-title">Here It Goes Again</span> <span class="artist">OK Go</span></li>
+<li><span class="year">2006</span> <span class="work-title">We Are Your Friends</span> <span class="artist">Justice vs. Simian</span></li>
+<li><span class="year">2006</span> <span class="work-title">Crazy</span> <span class="artist">Gnarls Barkley</span></li>
+<li><span class="year">2007</span> <span class="work-title">D.A.N.C.E.</span> <span class="artist">Justice</span></li>
+<li><span class="year">2007</span> <span class="work-title">Polyrhythm (video; 2007)</span> <span class="artist">Perfume</span></li>
+<li><span class="year">2007</span> <span class="work-title">Boyz (video; 2007)</span> <span class="artist">M.I.A.</span></li>
+<li><span class="year">2008</span> <span class="work-title">Wanderlust (video; 2008)</span> <span class="artist">Björk</span></li>
+<li><span class="year">2008</span> <span class="work-title">Single Ladies (Put a Ring on It)</span> <span class="artist">Beyoncé</span></li>
+<li><span class="year">2008</span> <span class="work-title">House of Cards</span> <span class="artist">Radiohead</span></li>
+<li><span class="year">2008</span> <span class="work-title">Haru Haru (video; 2008)</span> <span class="artist">BigBang</span></li>
+<li><span class="year">2009</span> <span class="work-title">Fire (space version)</span> <span class="artist">2NE1</span></li>
+<li><span class="year">2009</span> <span class="work-title">Bad Romance</span> <span class="artist">Lady Gaga</span></li>
+</ul></section>
+<section class="edition" data-edition="08"><h2>Edition 08</h2><ul class="works">
+<li><span class="year">2010</span> <span class="work-title">This Too Shall Pass (Rube Goldberg version)</span> <span class="artist">OK Go</span></li>
+<li><span class="year">2010</span> <span class="work-title">The Wilderness Downtown</span> <span class="artist">Arcade Fire</span></li>
+<li><span class="year">2010</span> <span class="work-title">Telephone</span> <span class="artist">Lady Gaga ft. Beyoncé</span></li>
+<li><span class="year">2010</span> <span class="work-title">Born Free</span> <span class="artist">M.I.A.</span></li>
+<li><span class="year">2010</span> <span class="work-title">Runaway (short film)</span> <span class="artist">Kanye West</span></li>
+<li><span class="year">2010</span> <span class="work-title">Waka Waka (This Time for Africa)</span> <span class="artist">Shakira ft. Freshlyground</span></li>
+<li><span class="year">2010</span> <span class="work-title">Enter the Ninja</span> <span class="artist">Die Antwoord</span></li>
+<li><span class="year">2010</span> <span class="work-title">Rolling in the Deep (video; 2010)</span> <span class="artist">Adele</span></li>
+<li><span class="year">2011</span> <span class="work-title">Call Your Girlfriend (video; 2011)</span> <span class="artist">Robyn</span></li>
+<li><span class="year">2011</span> <span class="work-title">Somebody That I Used to Know</span> <span class="artist">Gotye ft. Kimbra</span></li>
+<li><span class="year">2011</span> <span class="work-title">Video Games</span> <span class="artist">Lana Del Rey</span></li>
+<li><span class="year">2011</span> <span class="work-title">The Boys</span> <span class="artist">Girls&#x27; Generation</span></li>
+<li><span class="year">2012</span> <span class="work-title">Gangnam Style</span> <span class="artist">PSY</span></li>
+<li><span class="year">2012</span> <span class="work-title">Bad Girls</span> <span class="artist">M.I.A.</span></li>
+<li><span class="year">2012</span> <span class="work-title">Oblivion</span> <span class="artist">Grimes</span></li>
+<li><span class="year">2012</span> <span class="work-title">Run Boy Run</span> <span class="artist">Woodkid</span></li>
+<li><span class="year">2012</span> <span class="work-title">Chop My Money (remix ft. Akon &amp; May D)</span> <span class="artist">P-Square</span></li>
+<li><span class="year">2013</span> <span class="work-title">Papaoutai</span> <span class="artist">Stromae</span></li>
+<li><span class="year">2013</span> <span class="work-title">Water Me (video; 2013)</span> <span class="artist">FKA twigs</span></li>
+<li><span class="year">2013</span> <span class="work-title">Reflektor (interactive version)</span> <span class="artist">Arcade Fire</span></li>
+<li><span class="year">2013</span> <span class="work-title">Drunk in Love</span> <span class="artist">Beyoncé</span></li>
+<li><span class="year">2013</span> <span class="work-title">Happy (24-hour version)</span> <span class="artist">Pharrell Williams</span></li>
+<li><span class="year">2013</span> <span class="work-title">Like a Rolling Stone (interactive video)</span> <span class="artist">Bob Dylan</span></li>
+<li><span class="year">2013</span> <span class="work-title">The Fox (What Does the Fox Say?)</span> <span class="artist">Ylvis</span></li>
+<li><span class="year">2013</span> <span class="work-title">Watch Out for This (Bumaye) (video; 2013)</span> <span class="artist">Major Lazer</span></li>
+<li><span class="year">2014</span> <span class="work-title">Uptown Funk</span> <span class="artist">Mark Ronson ft. Bruno Mars</span></li>
+<li><span class="year">2014</span> <span class="work-title">Chandelier</span> <span class="artist">Sia</span></li>
+<li><span class="year">2014</span> <span class="work-title">I Won&#x27;t Let You Down</span> <span class="artist">OK Go</span></li>
+<li><span class="year">2014</span> <span class="work-title">Two Weeks</span> <span class="artist">FKA twigs</span></li>
+<li><span class="year">2014</span> <span class="work-title">Blank Space</span> <span class="artist">Taylor Swift</span></li>
+</ul></section>
+<section class="edition" data-edition="09"><h2>Edition 09</h2><ul class="works">
+<li><span class="year">2015</span> <span class="work-title">Where Are Ü Now</span> <span class="artist">Skrillex &amp; Diplo ft. Justin Bieber</span></li>
+<li><span class="year">2015</span> <span class="work-title">Alright</span> <span class="artist">Kendrick Lamar</span></li>
+<li><span class="year">2015</span> <span class="work-title">Stonemilker (360-degree video)</span> <span class="artist">Björk</span></li>
+<li><span class="year">2015</span> <span class="work-title">Hotline Bling</span> <span class="artist">Drake</span></li>
+<li><span class="year">2015</span> <span class="work-title">WTF (Where They From)</span> <span class="artist">Missy Elliott ft. Pharrell Williams</span></li>
+<li><span class="year">2015</span> <span class="work-title">Lean On</span> <span class="artist">Major Lazer &amp; DJ Snake ft. MØ</span></li>
+<li><span class="year">2015</span> <span class="work-title">Quand c&#x27;est?</span> <span class="artist">Stromae</span></li>
+<li><span class="year">2016</span> <span class="work-title">Formation</span> <span class="artist">Beyoncé</span></li>
+<li><span class="year">2016</span> <span class="work-title">Lazarus</span> <span class="artist">David Bowie</span></li>
+<li><span class="year">2016</span> <span class="work-title">Wide Open</span> <span class="artist">The Chemical Brothers ft. Beck</span></li>
+<li><span class="year">2016</span> <span class="work-title">Upside Down &amp; Inside Out</span> <span class="artist">OK Go</span></li>
+<li><span class="year">2016</span> <span class="work-title">Burn the Witch</span> <span class="artist">Radiohead</span></li>
+<li><span class="year">2016</span> <span class="work-title">Soy Yo</span> <span class="artist">Bomba Estéreo</span></li>
+<li><span class="year">2016</span> <span class="work-title">Africa ft. Sauti Sol</span> <span class="artist">Yemi Alade</span></li>
+<li><span class="year">2016</span> <span class="work-title">Love Confession (告白氣球)</span> <span class="artist">Jay Chou</span></li>
+<li><span class="year">2017</span> <span class="work-title">Mi Gente</span> <span class="artist">J Balvin &amp; Willy William</span></li>
+<li><span class="year">2017</span> <span class="work-title">Despacito</span> <span class="artist">Luis Fonsi ft. Daddy Yankee</span></li>
+<li><span class="year">2017</span> <span class="work-title">HUMBLE.</span> <span class="artist">Kendrick Lamar</span></li>
+<li><span class="year">2017</span> <span class="work-title">DNA</span> <span class="artist">BTS</span></li>
+<li><span class="year">2017</span> <span class="work-title">Obsession</span> <span class="artist">OK Go</span></li>
+<li><span class="year">2017</span> <span class="work-title">Come Closer</span> <span class="artist">Wizkid ft. Drake</span></li>
+<li><span class="year">2018</span> <span class="work-title">This Is America</span> <span class="artist">Childish Gambino</span></li>
+<li><span class="year">2018</span> <span class="work-title">PYNK</span> <span class="artist">Janelle Monáe</span></li>
+<li><span class="year">2018</span> <span class="work-title">Malamente</span> <span class="artist">Rosalía</span></li>
+<li><span class="year">2018</span> <span class="work-title">DDU-DU DDU-DU</span> <span class="artist">BLACKPINK</span></li>
+<li><span class="year">2018</span> <span class="work-title">Ye</span> <span class="artist">Burna Boy</span></li>
+<li><span class="year">2019</span> <span class="work-title">Cellophane</span> <span class="artist">FKA twigs</span></li>
+<li><span class="year">2019</span> <span class="work-title">Old Town Road (official movie)</span> <span class="artist">Lil Nas X ft. Billy Ray Cyrus</span></li>
+<li><span class="year">2019</span> <span class="work-title">Bad Guy</span> <span class="artist">Billie Eilish</span></li>
+<li><span class="year">2019</span> <span class="work-title">Kalank (title track; Arijit Singh version)</span> <span class="artist">Pritam / Arijit Singh</span></li>
+</ul></section>
+<section class="edition" data-edition="10"><h2>Edition 10</h2><ul class="works">
+<li><span class="year">2020</span> <span class="work-title">Blinding Lights</span> <span class="artist">The Weeknd</span></li>
+<li><span class="year">2020</span> <span class="work-title">Dynamite</span> <span class="artist">BTS</span></li>
+<li><span class="year">2020</span> <span class="work-title">How You Like That</span> <span class="artist">BLACKPINK</span></li>
+<li><span class="year">2020</span> <span class="work-title">Physical</span> <span class="artist">Dua Lipa</span></li>
+<li><span class="year">2020</span> <span class="work-title">Yo Perreo Sola</span> <span class="artist">Bad Bunny</span></li>
+<li><span class="year">2020</span> <span class="work-title">Sad Day</span> <span class="artist">FKA twigs</span></li>
+<li><span class="year">2020</span> <span class="work-title">Already (Black Is King sequence)</span> <span class="artist">Beyoncé</span></li>
+<li><span class="year">2021</span> <span class="work-title">MONTERO (Call Me By Your Name)</span> <span class="artist">Lil Nas X</span></li>
+<li><span class="year">2021</span> <span class="work-title">Cure for Me</span> <span class="artist">AURORA</span></li>
+<li><span class="year">2021</span> <span class="work-title">Essence</span> <span class="artist">Wizkid ft. Tems</span></li>
+<li><span class="year">2021</span> <span class="work-title">I Wanna Be Your Slave</span> <span class="artist">Maneskin</span></li>
+<li><span class="year">2022</span> <span class="work-title">Naatu Naatu (RRR sequence)</span> <span class="artist">M. M. Keeravani / Rahul Sipligunj / Kaala Bhairava</span></li>
+<li><span class="year">2022</span> <span class="work-title">Saoko</span> <span class="artist">Rosalía</span></li>
+<li><span class="year">2022</span> <span class="work-title">As It Was</span> <span class="artist">Harry Styles</span></li>
+<li><span class="year">2022</span> <span class="work-title">Calm Down</span> <span class="artist">Rema</span></li>
+<li><span class="year">2022</span> <span class="work-title">Ditto (side A)</span> <span class="artist">NewJeans</span></li>
+<li><span class="year">2022</span> <span class="work-title">L&#x27;enfer</span> <span class="artist">Stromae</span></li>
+<li><span class="year">2022</span> <span class="work-title">Matsuri</span> <span class="artist">Fujii Kaze</span></li>
+<li><span class="year">2023</span> <span class="work-title">Back on 74</span> <span class="artist">Jungle</span></li>
+<li><span class="year">2023</span> <span class="work-title">Water</span> <span class="artist">Tyla</span></li>
+<li><span class="year">2023</span> <span class="work-title">Idol</span> <span class="artist">YOASOBI</span></li>
+<li><span class="year">2023</span> <span class="work-title">Now and Then</span> <span class="artist">The Beatles</span></li>
+<li><span class="year">2023</span> <span class="work-title">Live Again</span> <span class="artist">The Chemical Brothers</span></li>
+<li><span class="year">2024</span> <span class="work-title">APT.</span> <span class="artist">ROSÉ &amp; Bruno Mars</span></li>
+<li><span class="year">2024</span> <span class="work-title">Not Like Us</span> <span class="artist">Kendrick Lamar</span></li>
+<li><span class="year">2024</span> <span class="work-title">The Hardest Part</span> <span class="artist">Washed Out</span></li>
+<li><span class="year">2024</span> <span class="work-title">Image</span> <span class="artist">Magdalena Bay</span></li>
+<li><span class="year">2025</span> <span class="work-title">A Stone Only Rolls Downhill</span> <span class="artist">OK Go</span></li>
+<li><span class="year">2025</span> <span class="work-title">Anxiety</span> <span class="artist">Doechii</span></li>
+<li><span class="year">2026</span> <span class="work-title">Swim</span> <span class="artist">BTS</span></li>
+</ul></section>
+</main>
+<script>
+const query = document.querySelector('#query');
+const edition = document.querySelector('#edition');
+const count = document.querySelector('#count');
+const empty = document.querySelector('#empty');
+const normalise = value => value.normalize('NFD').replace(/\p{M}+/gu, '').toLowerCase();
+const groups = Array.from(document.querySelectorAll('.edition'), section => ({
+  section,
+  works: Array.from(section.querySelectorAll('li'), item => ({item, text: normalise(item.textContent)}))
+}));
+function filterCatalogue() {
+  const terms = normalise(query.value).trim().split(/\s+/).filter(Boolean);
+  let total = 0;
+  for (const {section, works} of groups) {
+    const matchesEdition = !edition.value || edition.value === section.dataset.edition;
+    let visible = 0;
+    for (const {item, text} of works) {
+      item.hidden = !matchesEdition || !terms.every(term => text.includes(term));
+      if (!item.hidden) visible++;
+    }
+    section.hidden = visible === 0;
+    total += visible;
+  }
+  count.textContent = total + (total === 1 ? ' candidate' : ' candidates');
+  empty.hidden = total !== 0;
+}
+query.addEventListener('input', filterCatalogue);
+edition.addEventListener('change', filterCatalogue);
+document.querySelector('#filters').hidden = false;
+</script></body></html>
